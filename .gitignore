@@ -1,0 +1,11 @@
+# Segredos: senhas do Oracle
+.env
+
+# Ambiente virtual: recriável com pip install -r requirements.txt
+.venv/
+
+# Cache que o Python gera ao rodar os scripts
+__pycache__/
+
+# Segredos do Streamlit (vamos usar na Fase 5)
+.streamlit/secrets.toml
